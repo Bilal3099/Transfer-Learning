@@ -110,44 +110,16 @@ The original hard-label ROC curves are also provided for [DenseNet201](figures/d
     └── 12 evaluation plots (training curves, confusion matrices, ROC curves)
 ```
 
-## Run the experiments
+## How to Run
 
-1. Download and extract the Kaggle dataset into the local directory shown below:
+1. Download the [Chest X-Ray Images (Pneumonia) dataset](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia).
+2. Upload the dataset to Google Drive.
+3. Open one of the four notebooks in Google Colab.
+4. Enable a GPU runtime.
+5. Mount Google Drive and update the dataset path in the notebook to match your dataset location.
+6. Run the notebook cells sequentially.
 
-   ```text
-   data/chest_xray/
-   ├── train/
-   │   ├── NORMAL/
-   │   └── PNEUMONIA/
-   ├── test/
-   │   ├── NORMAL/
-   │   └── PNEUMONIA/
-   └── val/
-       ├── NORMAL/
-       └── PNEUMONIA/
-   ```
-
-2. Install the dependencies in a compatible Python environment:
-
-   ```bash
-   pip install -r requirements.txt
-   jupyter lab
-   ```
-
-3. Open one of the four notebooks and execute its cells from the repository root. A GPU-enabled environment is recommended for fine-tuning CNNs.
-
-   Alternatively, run the notebooks in Google Colab and set the environment variable `CHEST_XRAY_DIR` to the dataset folder after mounting Google Drive, if needed. For instance:
-
-   ```python
-   from google.colab import drive
-   import os
-   drive.mount('/content/drive')
-   os.environ['CHEST_XRAY_DIR'] = '/content/drive/MyDrive/archive/chest_xray'
-   ```
-
-   Run this configuration before the notebook's dataset-loading cell.
-
-The experiments were originally performed in Google Colab with TensorFlow/Keras. Legacy notebook APIs may require compatible package versions; the original environment was not fully recorded. Saved outputs are provided for inspection without retraining. The notebook copies have portable dataset paths and a corrected InceptionV3 single-image helper size; the original training settings and experimental outputs have otherwise been preserved.
+The experiments were originally conducted using TensorFlow and Keras in Google Colab. The notebooks contain saved training results, evaluation metrics, and visualizations, which can be viewed without retraining the models.
 
 ## Limitations and future work
 
