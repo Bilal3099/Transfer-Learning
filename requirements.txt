@@ -1,0 +1,15 @@
+# Original project used TensorFlow/Keras 2-era notebook APIs.
+# Exact historical versions were not recorded; use a compatible environment.
+tensorflow>=2.12,<2.16
+keras>=2.12,<2.16
+numpy<2
+scipy
+pandas
+matplotlib
+seaborn
+scikit-learn
+opencv-python
+Pillow
+tqdm
+h5py
+jupyterlab

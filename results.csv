@@ -1,0 +1,5 @@
+model,input_size_px,epochs,final_train_accuracy,final_training_validation_accuracy,heldout_correct,heldout_total,heldout_accuracy,hard_label_roc_auc
+densenet201,150,20,0.9866,0.9423,15,16,0.9375,0.9375
+resnet50,150,20,0.9870,0.9183,14,16,0.875,0.875
+inceptionv3,224,15,0.9887,0.9407,15,16,0.9375,0.9375
+xception,150,15,0.9885,0.9279,15,16,0.9375,0.9375
